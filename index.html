@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACEFIX Handyman Services | Handyman &amp; Building Maintenance Melbourne</title>
+<meta name="description" content="Reliable, professional handyman and building maintenance across Melbourne. Repairs, painting, tiling, carpentry, garden care and more. Call 0414 068 568 for a free quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1237a8;--navy:#0a1a4a;--green:#3a9a1e;--lime:#5cc728;--ink:#10151c;--silver:#eef1f5;--line:#d5dbe3;--white:#fff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,Arial,sans-serif;color:var(--ink);line-height:1.65;font-size:16px;background:var(--white)}
+h1,h2,h3,.logo-text{font-family:Montserrat,Arial,sans-serif;font-weight:800;text-transform:uppercase;line-height:1.15}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+header img{height:54px;width:auto;display:block}
+nav{display:flex;align-items:center;gap:24px;font-weight:600;font-size:.92rem}
+nav a{text-decoration:none}
+nav a:hover{color:var(--blue)}
+.btn{display:inline-block;background:var(--green);color:var(--white);font-weight:700;padding:14px 26px;border-radius:6px;text-decoration:none;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
+.btn:hover{background:#2f8217}
+.btn.blue{background:var(--blue)}
+.btn.blue:hover{background:#0d2a85}
+.btn.line{background:none;border:2px solid var(--white);margin-left:10px}
+.btn.line:hover{background:rgba(255,255,255,.12)}
+.hero{background:linear-gradient(115deg,var(--navy) 0 62%,var(--blue) 62% 100%);color:var(--white);padding:84px 0 110px;clip-path:polygon(0 0,100% 0,100% 86%,0 100%)}
+.hero h1{font-size:clamp(2rem,5.5vw,3.5rem);font-weight:800;max-width:12em;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p{max-width:34em;margin:20px 0 30px;font-size:1.1rem;color:#d8e0f5}
+.trust{margin-top:-56px;position:relative;z-index:2}
+.trust ul{list-style:none;padding:0;background:var(--white);border:1px solid var(--line);border-radius:10px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));box-shadow:0 8px 24px rgba(10,26,74,.12)}
+.trust li{padding:22px 20px;display:flex;gap:14px;align-items:center;font-weight:700;font-size:.9rem;text-transform:uppercase;border-right:1px solid var(--line)}
+.trust li:last-child{border:0}
+.dot{flex:none;width:44px;height:44px;border-radius:50%;background:var(--blue);color:var(--white);display:grid;place-items:center;font-size:1.2rem}
+.trust li:nth-child(even) .dot{background:var(--green)}
+section{padding:76px 0}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem);color:var(--navy);font-weight:800;margin-bottom:10px}
+.lead{color:#4a5565;max-width:38em;margin-bottom:34px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.services div{background:var(--silver);padding:22px 24px;border-left:6px solid var(--blue)}
+.services div:nth-child(even){border-color:var(--green)}
+.services h3{font-size:1.05rem;color:var(--navy);margin-bottom:6px}
+.services p{font-size:.93rem;color:#3d4757}
+.band{background:var(--navy);color:var(--white);text-align:center;padding:56px 0}
+.band p{font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:clamp(1.3rem,3.2vw,1.9rem);text-transform:uppercase}
+.band span{color:var(--lime)}
+.band small{display:block;margin-top:10px;color:#b8c4e6;font-size:1rem;font-family:Inter,sans-serif;;text-transform:none}
+.grid2{display:grid;grid-template-columns:1.2fr 1fr;gap:56px}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:.9rem}
+input,textarea{width:100%;padding:12px;border:1.5px solid #8b97a8;border-radius:6px;font:inherit;margin-top:4px}
+.card{background:var(--navy);color:var(--white);padding:32px;border-radius:10px;align-self:start}
+.card h3{font-size:1.25rem;margin-bottom:16px}
+.card p{margin-bottom:14px;color:#d8e0f5}
+.card strong{color:var(--lime);display:block;font-size:.85rem;text-transform:uppercase}
+.card a{font-size:1.5rem;font-weight:700;color:var(--white);text-decoration:none}
+.work{background:var(--silver)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.gallery figure{position:relative;overflow:hidden;border-radius:10px;aspect-ratio:4/3;background:var(--navy)}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.gallery figcaption{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;color:var(--white);font-size:.92rem;line-height:1.5;background:linear-gradient(to top,rgba(10,26,74,.92),rgba(10,26,74,.15) 70%)}
+.gallery figcaption strong{font-family:Montserrat,Arial,sans-serif;font-size:1.05rem;color:var(--lime);margin-bottom:4px}
+@media (hover:hover){
+.gallery figcaption{opacity:0;transition:opacity .3s;background:rgba(10,26,74,.88);justify-content:center}
+.gallery figure:hover figcaption,.gallery figure:focus figcaption{opacity:1}
+.gallery figure:hover img{transform:scale(1.05)}
+}
+footer{background:var(--ink);color:#9aa5b5;padding:24px 0;font-size:.85rem}
+@media(max-width:780px){nav a:not(.btn){display:none}.grid2{grid-template-columns:1fr}.trust li{border-right:0;border-bottom:1px solid var(--line)}.btn.line{margin:12px 0 0}.hero{background:var(--navy)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a href="#top"><img src="images/logo.png" alt="ACEFIX Handyman Services"></a>
+<nav><a href="#services">Services</a><a href="gallery.html">Recent work</a><a href="#contact">Contact</a><a class="btn" href="tel:0414068568">0414 068 568</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<h1>Your property, <em>our priority.</em></h1>
+<p>Reliable, professional handyman and building maintenance services across Melbourne. From small repairs to full renovations, we do it all.</p>
+<a class="btn" href="#contact">Get a free quote</a>
+<a class="btn line" href="tel:0414068568">Call 0414 068 568</a>
+</div></div>
+
+<div class="trust"><div class="wrap"><ul>
+<li><span class="dot" aria-hidden="true">&#10003;</span>Quality workmanship</li>
+<li><span class="dot" aria-hidden="true">$</span>Affordable pricing</li>
+<li><span class="dot" aria-hidden="true">&#9719;</span>On-time service</li>
+<li><span class="dot" aria-hidden="true">&#9733;</span>Customer satisfaction</li>
+</ul></div></div>
+
+<section id="services"><div class="wrap">
+<h2>Our handyman services</h2>
+<p class="lead">One local team for the repairs, upgrades and maintenance jobs around your home or property.</p>
+<div class="services">
+<div><h3>Repairs &amp; maintenance</h3><p>Home fixes, plastering, painting and general upkeep.</p></div>
+<div><h3>Furniture &amp; fixtures</h3><p>Assembly, TV mounting, picture hanging and shelving.</p></div>
+<div><h3>Door &amp; lock repairs</h3><p>Broken locks, hinges and misaligned doors, plus smart lock installs.</p></div>
+<div><h3>Carpentry &amp; flooring</h3><p>Doors, skirting, timber, vinyl and laminate installation.</p></div>
+<div><h3>Tiling &amp; grouting</h3><p>New tile installation, regrouting and repairs.</p></div>
+<div><h3>Kitchen &amp; bathroom</h3><p>Renovation, fittings, water damage repair and vanity replacement.</p></div>
+<div><h3>Painting &amp; wall finishing</h3><p>Interior and exterior painting, plastering and surface preparation.</p></div>
+<div><h3>Garden &amp; outdoor</h3><p>Fencing, decking, retaining walls and landscaping.</p></div>
+<div><h3>End of lease &amp; emergency</h3><p>Quick fixes to meet rental requirements and urgent repairs.</p></div>
+</div></div></section>
+
+<section id="work" class="work"><div class="wrap">
+<h2>Recent work</h2>
+<p class="lead">A few recent jobs from around Melbourne.</p>
+<div class="gallery">
+<figure tabindex="0">
+<img src="images/vanity-repair.jpg" alt="Bathroom vanity after water damage repair" loading="lazy">
+<figcaption><strong>Bathroom vanity repair</strong>Water-damaged materials removed and the vanity rebuilt.</figcaption>
+</figure>
+<figure tabindex="0">
+<img src="images/door-upgrade.jpg" alt="Front door fitted with a smart lock" loading="lazy">
+<figcaption><strong>Smart lock upgrade</strong>Keyless entry fitted for better security and convenience.</figcaption>
+</figure>
+<figure tabindex="0">
+<img src="images/oven-install.jpg" alt="Newly installed oven in a kitchen cabinet" loading="lazy">
+<figcaption><strong>Oven installation</strong>Old unit removed, new oven fitted and tested.</figcaption>
+</figure>
+</div>
+<p style="margin-top:28px"><a class="btn" href="gallery.html">See all recent work</a></p>
+</div></section>
+
+<div class="band"><div class="wrap">
+<p>Full renovations to minor repairs, <span>we do it all</span></p>
+<small>Serving Melbourne-wide. ACEFIX Building Maintenance Services Pty Ltd.</small>
+</div></div>
+
+<section id="contact"><div class="wrap grid2">
+<div>
+<h2>Request a free quote</h2>
+<p class="lead">Tell us what needs fixing. We'll get back to you quickly.</p>
+<form action="https://formspree.io/f/xljnrogkz" method="POST">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+<label>Email<input name="email" type="email" autocomplete="email"></label>
+<label>Suburb<input name="suburb" required></label>
+<label>What do you need done?<textarea name="message" rows="4" required></textarea></label>
+<button class="btn blue" type="submit">Send my request</button>
+</form>
+</div>
+<div class="card">
+<h3>Contact ACEFIX</h3>
+<p><strong>Call or text</strong><a href="tel:0414068568">0414 068 568</a></p>
+<p><strong>Service area</strong>Melbourne-wide</p>
+<p><strong>Find us on Facebook</strong>ACEFIX handyman</p>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">&copy; 2026 ACEFIX Building Maintenance Services Pty Ltd. Melbourne, Victoria. ABN: [add ABN]</div></footer>
+</body>
+</html>
